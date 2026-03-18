@@ -1,0 +1,8 @@
+[core]
+Server = https://mirror.yandex.ru/archlinux32/$arch/$repo
+
+[extra]
+Server = https://mirror.yandex.ru/archlinux32/$arch/$repo
+
+[community]
+Server = https://mirror.yandex.ru/archlinux32/$arch/$repo
