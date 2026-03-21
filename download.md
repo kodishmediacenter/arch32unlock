@@ -1,5 +1,5 @@
 # Arch Linux Downloads
-# Release Info
+# Release Info 
 
 The image can be burned to a CD, mounted as an ISO file, or be directly written to a USB stick using a utility like dd. It is intended for new installations only; an existing Arch Linux system can always be updated with pacman -Syu.
 
